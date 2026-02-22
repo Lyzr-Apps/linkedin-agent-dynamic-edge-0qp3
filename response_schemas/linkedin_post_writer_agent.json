@@ -1,14 +1,19 @@
 {
-  "agent_name": "LinkedIn Post Writer Agent",
+  "agent_name": "LinkedIn Post Writer & Publisher Agent",
   "agent_id": "699a424bbade9b14a87bd5fd",
   "agent_type": "json",
   "accessor": "json",
   "has_module_outputs": false,
+  "has_schedule": true,
+  "schedule_id": "699aad9c399dfadeac382584",
+  "tools": ["LINKEDIN_CREATE_USER_POST"],
   "schema": {
     "hook": "string",
     "body": "string",
     "cta": "string",
     "hashtags": "array of strings",
-    "full_post": "string"
+    "full_post": "string",
+    "posted_to_linkedin": "boolean",
+    "post_status": "string"
   }
 }
