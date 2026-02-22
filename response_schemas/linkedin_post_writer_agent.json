@@ -1,0 +1,14 @@
+{
+  "agent_name": "LinkedIn Post Writer Agent",
+  "agent_id": "699a424bbade9b14a87bd5fd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "hook": "string",
+    "body": "string",
+    "cta": "string",
+    "hashtags": "array of strings",
+    "full_post": "string"
+  }
+}

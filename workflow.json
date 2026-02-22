@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Topic & Preferences",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "linkedin_writer_agent",
+      "type": "Agent",
+      "label": "LinkedIn Post Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a424bbade9b14a87bd5fd",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.75,
+      "top_p": 0.95
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Post",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "linkedin_writer_agent"
+    },
+    {
+      "source": "linkedin_writer_agent",
+      "target": "output_node"
+    }
+  ]
+}

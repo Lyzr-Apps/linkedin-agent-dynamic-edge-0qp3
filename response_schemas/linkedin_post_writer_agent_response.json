@@ -1,0 +1,26 @@
+{
+  "agent_name": "LinkedIn Post Writer Agent",
+  "agent_id": "699a424bbade9b14a87bd5fd",
+  "description": "Generates thought leadership LinkedIn posts based on user-provided topics, tone preferences, and target audience. Crafts engaging hooks, structured body content, relevant hashtags, and strong CTAs following LinkedIn best practices.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "hook": "string",
+    "body": "string",
+    "cta": "string",
+    "hashtags": [
+      "string"
+    ],
+    "full_post": "string"
+  },
+  "example_response": {
+    "hook": "The attention-grabbing opening hook (first 2-3 lines)",
+    "body": "The main body content of the post",
+    "cta": "The call-to-action at the end",
+    "hashtags": [
+      "sample string"
+    ],
+    "full_post": "The complete formatted LinkedIn post ready to copy"
+  }
+}
